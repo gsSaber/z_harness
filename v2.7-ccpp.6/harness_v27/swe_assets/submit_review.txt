@@ -1,0 +1,16 @@
+Review the patch below before final submission.
+- Trace the actual caller and check that the implementation meets the issue and preserves
+  unrelated behavior. Check lifetimes, edge inputs, error paths and public compatibility.
+- Before calling submit again, use a focused search or source view to inspect adjacent
+  declarations and sibling interfaces (including overloads and variants). Trace them to
+  the related implementations and call sites. Check whether the same failing input or
+  boundary case exposes the same faulty assumption there. Fix only confirmed instances
+  of the same defect and preserve intentional differences.
+- If code changed since the last test, rebuild the affected target and rerun the focused
+  check when feasible. Confirm the result came from your new code and actual test cases.
+- Use git status --short. Remove only your own scratch files, unintended generated outputs
+  and unrelated changes. Restore any test changes you made. Do not remove existing project files.
+- Call submit again when ready.
+<diff>
+{{diff}}
+</diff>
